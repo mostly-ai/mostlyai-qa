@@ -50,7 +50,7 @@ dev = [
     "pytest>=9.0",
     "ruff>=0.17.6,<0.18",  # sync'ed with .pre-commit-config
     "prek>=0.5.12",
-    "ty==0.0.112",  # pinned: ty is pre-1.0 and diagnostics change between releases
+    "ty==1.5.0",  # pinned: ty is pre-1.0 and diagnostics change between releases
     "twine>=6.1",
     "ipykernel>=6.25",
 ]
